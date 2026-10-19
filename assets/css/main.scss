@@ -42,3 +42,9 @@ html[data-theme="dark"] {
   --global-hover-color: #ff5c5c;
   --global-code-bg-color: rgba(255, 92, 92, 0.08);
 }
+
+@media (min-width: 576px) {
+  .profile {
+    width: 24%;
+  }
+}
